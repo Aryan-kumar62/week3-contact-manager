@@ -12,14 +12,14 @@ The Contact Management System is a Python application that allows users to manag
 
 The objectives of this project are:
 
-* Learn and implement Python functions
-* Work with dictionaries for structured data storage
-* Practice file handling using JSON
-* Implement CRUD operations
-* Validate user input
-* Use string methods for formatting
-* Create a menu-driven application
-* Handle errors gracefully
+- Learn and implement Python functions
+- Work with dictionaries for structured data storage
+- Practice file handling using JSON
+- Implement CRUD operations
+- Validate user input
+- Use string methods for formatting
+- Create a menu-driven application
+- Handle errors gracefully
 
 ---
 
@@ -37,9 +37,9 @@ Learned how to store and retrieve structured data using key-value pairs.
 
 Used methods such as:
 
-* `.strip()`
-* `.title()`
-* `.lower()`
+- `.strip()`
+- `.title()`
+- `.lower()`
 
 for formatting and cleaning user input.
 
@@ -87,11 +87,11 @@ Handled invalid user inputs and missing data safely.
 
 # Technologies Used
 
-* Python 3
-* Visual Studio Code
-* Git
-* GitHub
-* JSON
+- Python 3
+- Visual Studio Code
+- Git
+- GitHub
+- JSON
 
 ---
 
@@ -129,8 +129,8 @@ contacts = {
 
 ## Prerequisites
 
-* Python 3 installed
-* Visual Studio Code (optional)
+- Python 3 installed
+- Visual Studio Code (optional)
 
 ## Steps
 
@@ -188,14 +188,14 @@ Create separate functions for each operation.
 
 Functions created:
 
-* add_contact()
-* search_contact()
-* update_contact()
-* delete_contact()
-* display_contacts()
-* statistics()
-* load_contacts()
-* save_contacts()
+- add_contact()
+- search_contact()
+- update_contact()
+- delete_contact()
+- display_contacts()
+- statistics()
+- load_contacts()
+- save_contacts()
 
 ---
 
@@ -205,9 +205,9 @@ Implement input validation.
 
 Completed for:
 
-* Phone numbers
-* Email addresses
-* Contact names
+- Phone numbers
+- Email addresses
+- Contact names
 
 ---
 
@@ -217,9 +217,9 @@ Use string methods.
 
 Completed using:
 
-* .strip()
-* .title()
-* .lower()
+- .strip()
+- .title()
+- .lower()
 
 ---
 
@@ -237,9 +237,9 @@ Implement file persistence.
 
 Completed using:
 
-* JSON file storage
-* Automatic save
-* Automatic load
+- JSON file storage
+- Automatic save
+- Automatic load
 
 ---
 
@@ -358,15 +358,15 @@ Contact removed successfully.
 
 ## Add Contact Screenshot
 
-(Insert output1.png here)
+![Add Contact](output1.png)
 
 ## Search/View Contact Screenshot
 
-(Insert output2.png here)
+![Search Contact](output2.png)
 
 ## Validation Screenshot
 
-(Insert validation.png here)
+![Validation](validation.png)
 
 ---
 
